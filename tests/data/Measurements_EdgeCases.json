@@ -1,0 +1,7 @@
+// cas limites
+
+{"client":"0000001","tenantId":"0000001","licenseKey":"AAAA1111BBBB2222CCCC3333DDDD4444EEEE5555FFFF6666AAAA7777BBBB8888","runtimeUId":"111","runtimeAlias":"Edge"}
+   
+{"product":"PIE","from":1788256800000,"to":1788256800000,"measurements":{"ServiceInvoke":[5.0,1.0,5]}}
+{"product":"PIE","from":1788343200000,"to":1788343200000,"measurements":{"ISTransactionMeasure":[12.5,1.0,12]}}
+{"product":"PIE","from":1788429600000,"to":1788429600000,"measurements":{"ISTransactionMeasure":[148.0,30.0,132]}}
